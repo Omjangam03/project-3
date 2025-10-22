@@ -1,0 +1,306 @@
+ .background {
+     position: relative;
+     background-image: url(images/background.png);
+     height: 300vh;
+     width: 130vw;
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-position: center;
+     filter: brightness(0.85) contrast(1.15) saturate(1.2);
+     overflow: hidden;
+ }
+
+ .background::after {
+     content: "";
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 300vh;
+     background: linear-gradient(to bottom,
+             rgba(15, 60, 90, 0.35),
+             rgba(0, 0, 0, 0.55));
+     mix-blend-mode: overlay;
+     pointer-events: none;
+ }
+
+
+ .nav-logo {
+     height: fit-content;
+     width: 100px;
+     /* display: flex; */
+ }
+
+ .nav {
+     height: 30px;
+     width: 100%;
+5     padding-left: 100px;
+     padding-top: 100px;
+     display: flex;
+
+ }
+
+ .menu {
+     margin-left: 600px;
+     text-align: center;
+     gap: 30px;
+     display: flex;
+     color: aliceblue;
+ }
+
+ .ac-logo {
+     margin-left: 700px;
+ }
+
+ #Social {
+     height: fit-content;
+     margin-top: 400px;
+     margin-left: 100px;
+     display: flex;
+ }
+
+ .content1 {
+     height: 70vh;
+     width: 60vw;
+     margin-left: 700px;
+     margin-top: -200px;
+     display: flex;
+     display: inline-block;
+ }
+
+ #cont-img {
+     position: absolute;
+ }
+
+ .text {
+     font-weight: 600;
+     font-size: 88px;
+     line-height: 100px;
+     font-family: 'Times New Roman', Times, serif;
+     color: white;
+ }
+
+ #text-img {
+     height: fit-content;
+     width: 50px;
+     margin-left: 200px;
+     filter: blur(1px);
+ }
+
+ .text1 {
+     color: white;
+     font-size: 20px;
+ }
+
+ .background2 {
+     position: relative;
+     height: 400vh;
+     width: 130vw;
+     background: linear-gradient(to bottom,
+             rgba(10, 20, 40, 1) 0%,
+             rgba(15, 60, 90, 0.9) 40%,
+             rgba(0, 0, 0, 1) 100%);
+     overflow: hidden;
+ }
+
+ .background2::after {
+     content: "";
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: radial-gradient(circle at center,
+             rgba(255, 255, 255, 0.05) 0%,
+             rgba(0, 0, 0, 0.8) 80%);
+     mix-blend-mode: overlay;
+     pointer-events: none;
+ }
+
+ .primary-content {
+     height: 300vh;
+     width: 80vw;
+     margin-left: 400px;
+     margin-top: 100px;
+ }
+
+ .get-started {
+     height: 720px;
+     background-image: url(images/Equipment.png);
+     background-repeat: no-repeat;
+     display: flex;
+
+ }
+
+ #equip {
+     padding-top: 100px;
+     padding-left: 150px;
+ }
+
+ .hiker-intro {
+     font-size: 88px;
+     color: white;
+     width: 700px;
+     /* padding-left: 150px; */
+
+
+ }
+
+ .hiker-text {
+     font-size: 18px;
+     height: 150px;
+     width: 530px;
+     margin-top: -100px;
+
+
+ }
+
+ .intro {
+     width: 700px;
+ }
+
+ #img1 {
+     height: 720px;
+     width: 500px;
+ }
+
+ .hiking-gear {
+     background-image: url(images/02.png);
+     height: 720px;
+     background-repeat: no-repeat;
+     display: flex;
+     /* margin-left: 500px; */
+     /* margin-top: -700px; */
+     padding-left: 20px;
+ }
+
+ #img2 {
+     height: 720px;
+     width: 500px;
+ }
+
+ .hiking-2 {
+     height: 720px;
+     display: flex;
+ }
+
+ .hiker-content {
+     font-size: 18px;
+     height: 720px;
+     width: 700px;
+     /* margin-left: 500px; */
+     padding-top: -800px;
+
+
+ }
+
+ #equip2 {
+     height: fit-content;
+     width: fit-content;
+     padding-top: 100px;
+     margin-left: -400px;
+
+ }
+
+ .hiker-intro2 {
+     height: 800px;
+     width: 500px;
+ }
+
+ .intro2 {
+     width: 700px;
+     height: 500px;
+     margin-top: 170px;
+     margin-right: 100px;
+     color: white;
+     font-size: 88px;
+ }
+
+ .hiker-text2 {
+     margin-top: -300px;
+     color: white;
+     font-size: 18px;
+ }
+
+ .get-started3 {
+     height: 720px;
+     background-image: url(images/03.png);
+     background-repeat: no-repeat;
+     display: flex;
+
+ }
+
+ #equip3 {
+     padding-top: 100px;
+     padding-left: 150px;
+ }
+
+ .hiker-intro3 {
+     font-size: 88px;
+     color: white;
+     width: 700px;
+     /* padding-left: 150px; */
+
+
+ }
+
+ .hiker-text3 {
+     font-size: 18px;
+     height: 150px;
+     width: 530px;
+     margin-top: -100px;
+
+
+ }
+
+ .intro3 {
+     width: 700px;
+ }
+
+ #img3 {
+     height: 720px;
+     width: 500px;
+ }
+
+ .about {
+     height: 500px;
+     width: 80vw;
+     margin-left: 400px;
+     display: flex
+ }
+
+ .paragraph {
+
+     width: 300px;
+     color: white;
+     font-size: 18px;
+     font-weight: 200;
+ }
+
+ #last {
+     margin-top: 100px;
+ }
+
+ #logo3 {
+     margin-top: 100px;
+ }
+
+ .content-1 {
+     width: 400px;
+ }
+
+ .content-2 {
+     color: white;
+     width: 200px;
+     height: fit-content;
+     margin-top: 100px;
+     margin-left: 200px;
+ }
+
+ .content-3 {
+     color: white;
+     width: 200px;
+     height: fit-content;
+     margin-top: 100px;
+     margin-left: 200px;
+ }
